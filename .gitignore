@@ -1,0 +1,48 @@
+# Archivos del sistema macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.gradle/
+
+# Archivos de prueba grandes
+android/src/test/resources/**/*.apk
+android/src/test/resources/**/*.zip
+android/target/
+
+# Artefactos de compilación
+api-tests/booer_api_automation/.allure/
+node_modules/
+build/
+dist/
+*.class
+*.jar
+*.war
+
+# Dependencies
+.m2/
+target/
+
+# Logs
+*.log
+logs/
+
+# Test outputs
+test-output/
+.allure/
+
+# Local environment files
+.env
+.env.local
+*.properties
+!gradle.properties
+
+# OS files
+Thumbs.db
