@@ -1,0 +1,13 @@
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/base/RetryAnalyzer.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/base/testsetup/AbstractBaseAuthenticatedTest.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/base/testsetup/AbstractBaseTest.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/base/testsetup/TokenSetupException.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/model/Booking.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/model/Bookingdates.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/model/User.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/tests/auth/AuthTest.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/tests/booking/BookingTest.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/tests/ping/PingTest.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/utilities/commons/TestGroups.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/utilities/commons/Utilities.java
+/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/src/test/java/com/booker/testing/utilities/service/ServicePath.java

@@ -1,0 +1,11 @@
+{
+  "name" : "Allure",
+  "output" : "/Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/api-tests/booker_api_automation/target/site/allure-maven-plugin",
+  "plugins" : {
+    "awesome" : {
+      "options" : {
+        "singleFile" : false
+      }
+    }
+  }
+}

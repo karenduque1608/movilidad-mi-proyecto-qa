@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-29T15:40:43 COT" name="Single Auth Test" finished-at="2026-07-29T15:40:44 COT" duration-ms="1347">
+    <groups>
+      <group name="AUTH">
+        <method signature="AuthTest.createTokenHappyPath(java.lang.String,java.lang.String,java.lang.String,org.testng.ITestContext)[pri:0, instance:com.booker.testing.tests.auth.AuthTest@1ca3d25b]" name="createTokenHappyPath" class="com.booker.testing.tests.auth.AuthTest"/>
+      </group> <!-- AUTH -->
+      <group name="SMOKE">
+        <method signature="AuthTest.createTokenHappyPath(java.lang.String,java.lang.String,java.lang.String,org.testng.ITestContext)[pri:0, instance:com.booker.testing.tests.auth.AuthTest@1ca3d25b]" name="createTokenHappyPath" class="com.booker.testing.tests.auth.AuthTest"/>
+      </group> <!-- SMOKE -->
+    </groups>
+    <test started-at="2026-07-29T15:40:43 COT" name="Auth Test" finished-at="2026-07-29T15:40:44 COT" duration-ms="1347">
+      <class name="com.booker.testing.tests.auth.AuthTest">
+        <test-method signature="createTokenHappyPath(java.lang.String,java.lang.String,java.lang.String,org.testng.ITestContext)[pri:0, instance:com.booker.testing.tests.auth.AuthTest@1ca3d25b]" started-at="2026-07-29T15:40:43 COT" name="createTokenHappyPath" finished-at="2026-07-29T15:40:44 COT" duration-ms="1309" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[application/json]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[org.testng.TestRunner@8e25d3f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTokenHappyPath -->
+      </class> <!-- com.booker.testing.tests.auth.AuthTest -->
+    </test> <!-- Auth Test -->
+  </suite> <!-- Single Auth Test -->
+</testng-results>

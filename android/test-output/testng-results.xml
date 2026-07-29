@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="3" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-29T14:19:41 COT" name="Product Test Suite" finished-at="2026-07-29T14:20:23 COT" duration-ms="41630">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:AndroidRunnerTest@2aece37d]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-07-29T14:19:41 COT" name="Product Acceptance Tests Android" finished-at="2026-07-29T14:20:23 COT" duration-ms="41630">
+      <class name="AndroidRunnerTest">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:AndroidRunnerTest@2aece37d]" started-at="2026-07-29T14:19:41 COT" name="setUpClass" finished-at="2026-07-29T14:19:42 COT" duration-ms="113" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@4b5a5ed1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method is-config="true" signature="setUpAppium()[pri:0, instance:AndroidRunnerTest@2aece37d]" started-at="2026-07-29T14:19:42 COT" name="setUpAppium" finished-at="2026-07-29T14:19:42 COT" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAppium -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:AndroidRunnerTest@2aece37d]" started-at="2026-07-29T14:19:42 COT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-29T14:19:56 COT" duration-ms="14791" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login with invalid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Invalid Login"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:AndroidRunnerTest@2aece37d]" started-at="2026-07-29T14:19:56 COT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-29T14:20:03 COT" duration-ms="6498" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login with empty email"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Invalid Login"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:AndroidRunnerTest@2aece37d]" started-at="2026-07-29T14:20:03 COT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-29T14:20:10 COT" duration-ms="7476" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login with empty password"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Invalid Login"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Password field is not empty expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Password field is not empty expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at steps.ValidationSteps.thePasswordFieldShouldBeEmptyOrDisabled(ValidationSteps.java:36)
+at ✽.the password field should be empty or disabled(file:///Users/karenalexandraduquesolarte/AutomationFrameworks/GitHub/movilidad-mi-proyecto-qa/android/src/test/resources/features/LoginInvalido.feature:24)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:AndroidRunnerTest@2aece37d]" started-at="2026-07-29T14:20:10 COT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-29T14:20:23 COT" duration-ms="12605" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["01. Book a hotel in  "Cuzco" from the date "mar, 14 feb" until  "mar, 28 feb" with rooms  and guests  "1" , "2" , "1""]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownAppium()[pri:0, instance:AndroidRunnerTest@2aece37d]" started-at="2026-07-29T14:20:23 COT" name="tearDownAppium" finished-at="2026-07-29T14:20:23 COT" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownAppium -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:AndroidRunnerTest@2aece37d]" started-at="2026-07-29T14:20:23 COT" name="tearDownClass" finished-at="2026-07-29T14:20:23 COT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- AndroidRunnerTest -->
+    </test> <!-- Product Acceptance Tests Android -->
+  </suite> <!-- Product Test Suite -->
+</testng-results>

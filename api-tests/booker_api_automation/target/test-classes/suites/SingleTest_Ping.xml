@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Single Ping Test" verbose="1" configfailurepolicy="continue">
+    <parameter name="BaseURL" value="https://restful-booker.herokuapp.com" />
+    <parameter name="contentType" value="application/json" />
+    <parameter name="accept" value="application/json" />
+
+    <test name="Ping Test">
+        <classes>
+            <class name="com.booker.testing.tests.ping.PingTest" />
+        </classes>
+    </test>
+</suite>

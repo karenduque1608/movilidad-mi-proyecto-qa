@@ -1,0 +1,32 @@
+{
+  "configs": {
+    "karenalexandraduquesolarte": {
+      "android": "/Users/karenalexandraduquesolarte/Library/Android/sdk",
+      "java": "/opt/homebrew/Cellar/openjdk@17/17.0.19/libexec/openjdk.jdk/Contents/Home",
+      "node": "/opt/homebrew/bin/node",
+      "executable": "/opt/homebrew/bin/appium",
+      "log": "target/appium.log"
+    }
+
+  },
+  "servers": [
+    {
+      "os": "android",
+      "ip": "127.0.0.1",
+      "port": 4723,
+      "device": "androidPixel",
+      "app": "apk"
+    }
+  ],
+  "apps": {
+    "apk": "booking-com-32-9.apk"
+  },
+  "capabilities": {
+    "androidPixel": {
+      "appium:autoGrantPermissions": true,
+      "appium:deviceName": "emulator-5554",
+      "appium:appPackage": "com.booking",
+      "appium:appActivity": "com.booking.startup.HomeActivity"
+    }
+  }
+}

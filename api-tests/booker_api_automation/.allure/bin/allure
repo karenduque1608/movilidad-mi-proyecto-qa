@@ -1,0 +1,4 @@
+#!/bin/sh
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname "$0")" && pwd)
+INSTALL_DIR=$(CDPATH= cd -- "$SCRIPT_DIR/.." && pwd)
+exec "$INSTALL_DIR/node-v24.14.1-darwin-arm64/bin/node" "$INSTALL_DIR/allure-3.4.1/node_modules/allure/cli.js" "$@"

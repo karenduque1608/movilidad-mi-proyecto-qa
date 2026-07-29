@@ -1,0 +1,13 @@
+com/booker/testing/utilities/commons/Utilities.class
+com/booker/testing/base/testsetup/AbstractBaseTest.class
+com/booker/testing/tests/booking/BookingTest.class
+com/booker/testing/base/testsetup/TokenSetupException.class
+com/booker/testing/tests/ping/PingTest.class
+com/booker/testing/base/testsetup/AbstractBaseAuthenticatedTest.class
+com/booker/testing/utilities/commons/TestGroups.class
+com/booker/testing/base/RetryAnalyzer.class
+com/booker/testing/model/Booking.class
+com/booker/testing/tests/auth/AuthTest.class
+com/booker/testing/model/User.class
+com/booker/testing/utilities/service/ServicePath.class
+com/booker/testing/model/Bookingdates.class
